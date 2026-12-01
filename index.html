@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <!-- Кодування, щоб українські літери показувались правильно -->
+  <meta charset="UTF-8">
+  <!-- Правильний масштаб на телефонах -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пізнавальний сайт про шкоду куріння, вейпів, алкоголю та трейнхопінгу">
+  <title>Обери життя — Головна</title>
+  <!-- Шрифти Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Наш файл стилів -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА САЙТУ ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">🌿 Обери <span>життя</span></a>
+      <button class="burger" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html" class="active">Головна</a></li>
+          <li><a href="statti.html">Статті</a></li>
+          <li><a href="test.html">Тест</a></li>
+          <li><a href="dovidka.html">Питання і допомога</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ГОЛОВНИЙ БАНЕР ===== -->
+    <section class="hero">
+      <div class="container">
+        <h1>Твоє здоров'я — твій вибір</h1>
+        <p>Дізнайся правду про куріння, вейпи, алкоголь і небезпечні «розваги» на залізниці. Лише перевірені факти — без моралізаторства.</p>
+        <a href="statti.html" class="btn btn-primary">Читати статті</a>
+        <a href="test.html" class="btn btn-outline">Пройти тест</a>
+      </div>
+    </section>
+
+    <!-- ===== СТАТИСТИКА (числа анімуються через JS) ===== -->
+    <section class="stats">
+      <div class="container reveal">
+        <h2>Цифри, над якими варто замислитись</h2>
+        <p class="section-lead">Дані Всесвітньої організації охорони здоров'я (ВООЗ).</p>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-number" data-target="7" data-suffix=" млн+">0</div>
+            <p>смертей щороку через тютюн</p>
+            <small>ВООЗ, інформаційний бюлетень «Тютюн»</small>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="2.6" data-suffix=" млн">0</div>
+            <p>смертей за рік через алкоголь</p>
+            <small>ВООЗ, дані за 2019 рік</small>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="40" data-suffix=" млн+">0</div>
+            <p>дітей 13–15 років вживають тютюнові вироби</p>
+            <small>ВООЗ, травень 2026</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КАРТКИ ФАКТІВ (перевертаються при кліку) ===== -->
+    <section>
+      <div class="container reveal">
+        <h2>Чи знаєш ти, що…</h2>
+        <p class="section-lead">Натисни на картку, щоб перевернути її і побачити факт.</p>
+        <div class="flip-grid">
+
+          <button class="flip-card" aria-label="Факт про пасивне куріння">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="icon">🚬</div>
+                <h3>Шкодить навіть тим, хто не курить?</h3>
+                <p class="hint">Натисни, щоб дізнатися</p>
+              </div>
+              <div class="flip-back">
+                <p>Так! Пасивне куріння щороку вбиває близько <strong>1,6 мільйона</strong> людей, які самі не курили.</p>
+                <p class="src">Джерело: ВООЗ</p>
+              </div>
+            </div>
+          </button>
+
+          <button class="flip-card" aria-label="Факт про вейпи">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="icon">💨</div>
+                <h3>Вейп — це просто ароматна пара?</h3>
+                <p class="hint">Натисни, щоб дізнатися</p>
+              </div>
+              <div class="flip-back">
+                <p>Ні. Аерозоль вейпів зазвичай містить <strong>нікотин і токсичні речовини</strong>. Навіть деякі «безнікотинові» рідини мали нікотин.</p>
+                <p class="src">Джерело: ВООЗ</p>
+              </div>
+            </div>
+          </button>
+
+          <button class="flip-card" aria-label="Факт про алкоголь і молодь">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="icon">🍺</div>
+                <h3>Алкоголь і молодь</h3>
+                <p class="hint">Натисни, щоб дізнатися</p>
+              </div>
+              <div class="flip-back">
+                <p>У Європейському регіоні алкоголь спричиняє <strong>1 з 4 смертей</strong> молоді віком 19–24 роки, переважно через травми.</p>
+                <p class="src">Джерело: ВООЗ Європа</p>
+              </div>
+            </div>
+          </button>
+
+          <button class="flip-card" aria-label="Факт про трейнхопінг">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="icon">⚡</div>
+                <h3>Можна не торкатися проводу?</h3>
+                <p class="hint">Натисни, щоб дізнатися</p>
+              </div>
+              <div class="flip-back">
+                <p>У проводі над поїздом — близько <strong>27 500 вольт</strong>. Електрична дуга може «вдарити» навіть без дотику.</p>
+                <p class="src">Джерело: правила електробезпеки на залізниці</p>
+              </div>
+            </div>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ТЕМИ САЙТУ ===== -->
+    <section class="stats">
+      <div class="container reveal">
+        <h2>Про що цей сайт</h2>
+        <p class="section-lead">Обери тему, яка цікавить тебе найбільше.</p>
+        <div class="topics-grid">
+          <a href="statti.html#kurinnya" class="topic">
+            <div class="icon">🚭</div>
+            <h3>Куріння і вейпи</h3>
+            <p>Що відбувається з легенями, серцем і мозком.</p>
+          </a>
+          <a href="statti.html#alkogol" class="topic">
+            <div class="icon">🍷</div>
+            <h3>Алкоголь</h3>
+            <p>Чому немає «безпечної» дози для підлітка.</p>
+          </a>
+          <a href="statti.html#trainhopping" class="topic">
+            <div class="icon">🚆</div>
+            <h3>Трейнхопінг</h3>
+            <p>Чому їзда на даху поїзда — не екстрим, а смертельний ризик.</p>
+          </a>
+          <a href="test.html" class="topic">
+            <div class="icon">📝</div>
+            <h3>Перевір себе</h3>
+            <p>Тест із 8 питань — дізнайся, скільки ти знаєш.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== ПІДВАЛ ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 «Обери життя» — навчальний проєкт з веб-технологій, учениця 11 класу.</p>
+      <p>Інформація на сайті має освітній характер. <a href="dovidka.html#dzherela">Джерела</a></p>
+    </div>
+  </footer>
+
+  <!-- Підключаємо JavaScript в кінці, щоб сторінка вже була завантажена -->
+  <script src="js/script.js"></script>
+</body>
+</html>

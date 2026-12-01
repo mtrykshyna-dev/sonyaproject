@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="28" height="28" fill="#2f4a2a"/><rect width="3" height="28" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#p)"/>
+  <circle cx="400" cy="210" r="120" fill="#f7f3e6" opacity="0.95"/>
+  <circle cx="400" cy="210" r="132" fill="none" stroke="#b5a776" stroke-width="6"/>
+  <text x="400" y="250" font-size="120" text-anchor="middle">🍷</text>
+  <text x="400" y="410" font-family="Georgia, serif" font-weight="700" font-size="48" fill="#ffffff" text-anchor="middle">Алкоголь</text>
+  <text x="400" y="470" font-family="Arial, sans-serif" font-size="27" fill="#ece5cc" text-anchor="middle">Пов&#x27;язаний з понад 200 хворобами</text>
+  <text x="400" y="515" font-family="Arial, sans-serif" font-size="24" fill="#ece5cc" text-anchor="middle" opacity="0.9">Серед них — 7 видів раку</text>
+</svg>
