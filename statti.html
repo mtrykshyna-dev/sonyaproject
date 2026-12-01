@@ -3,10 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Статті про шкоду куріння, вейпів, алкоголю та трейнхопінгу">
   <title>Обери життя — Статті</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,7 +12,7 @@
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo">🌿 Обери <span>життя</span></a>
-      <button class="burger" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <button class="burger">☰</button>
       <nav class="nav">
         <ul>
           <li><a href="index.html">Головна</a></li>
@@ -37,8 +34,7 @@
 
     <section>
       <div class="container">
-        <!-- Навігація по статтях: посилання на якорі (#id) -->
-        <nav class="article-nav" aria-label="Розділи статей">
+        <nav class="article-nav">
           <a href="#kurinnya">🚭 Куріння</a>
           <a href="#vejpy">💨 Вейпи</a>
           <a href="#alkogol">🍷 Алкоголь</a>
@@ -49,7 +45,6 @@
 
     <div class="container">
 
-      <!-- ===== СТАТТЯ 1: КУРІННЯ ===== -->
       <article class="article reveal" id="kurinnya">
         <div class="article-header">
           <div class="icon">🚭</div>
@@ -75,7 +70,6 @@
         <p class="source">Джерела: ВООЗ, бюлетень «Тютюн»; ВООЗ Європа, «Вплив тютюну на здоров'я» (2025).</p>
       </article>
 
-      <!-- ===== СТАТТЯ 2: ВЕЙПИ ===== -->
       <article class="article reveal" id="vejpy">
         <div class="article-header">
           <div class="icon">💨</div>
@@ -92,7 +86,6 @@
         <p class="source">Джерела: ВООЗ, «Тютюн: електронні сигарети» (питання і відповіді, 2024); ВООЗ, прес-реліз від 29.05.2026.</p>
       </article>
 
-      <!-- ===== СТАТТЯ 3: АЛКОГОЛЬ ===== -->
       <article class="article reveal" id="alkogol">
         <div class="article-header">
           <div class="icon">🍷</div>
@@ -118,7 +111,6 @@
         <p class="source">Джерела: ВООЗ, бюлетень «Алкоголь»; ВООЗ, прес-реліз від 25.06.2024; ВООЗ Європа, «Вживання алкоголю» (2024).</p>
       </article>
 
-      <!-- ===== СТАТТЯ 4: ТРЕЙНХОПІНГ ===== -->
       <article class="article reveal" id="trainhopping">
         <div class="article-header">
           <div class="icon">🚆</div>
@@ -149,48 +141,45 @@
       </article>
     </div>
 
-    <!-- ===== ГАЛЕРЕЯ (клік — збільшення) ===== -->
     <section class="gallery-section">
       <div class="container">
         <h2>Галерея-інфографіка</h2>
         <p class="section-lead">Натисни на зображення, щоб збільшити. Гортати можна стрілками на клавіатурі.</p>
         <div class="gallery">
-          <!-- data-full — яке зображення відкрити; data-caption — підпис -->
-          <button class="gallery-item" data-full="img/legeni.svg" data-caption="Курці мають до 22 разів вищий ризик раку легень (ВООЗ Європа).">
-            <img src="img/legeni.svg" alt="Інфографіка: легені курця" loading="lazy"><span>Легені курця</span>
+          <button class="gallery-item" data-caption="Курці мають до 22 разів вищий ризик раку легень (ВООЗ Європа).">
+            <img src="img/legeni.svg" alt="Інфографіка: легені курця"><span>Легені курця</span>
           </button>
-          <button class="gallery-item" data-full="img/mozok.svg" data-caption="Нікотин шкодить розвитку мозку підлітків (ВООЗ).">
-            <img src="img/mozok.svg" alt="Інфографіка: мозок підлітка" loading="lazy"><span>Мозок підлітка</span>
+          <button class="gallery-item" data-caption="Нікотин шкодить розвитку мозку підлітків (ВООЗ).">
+            <img src="img/mozok.svg" alt="Інфографіка: мозок підлітка"><span>Мозок підлітка</span>
           </button>
-          <button class="gallery-item" data-full="img/vape.svg" data-caption="Аерозоль вейпів містить нікотин і токсичні речовини (ВООЗ).">
-            <img src="img/vape.svg" alt="Інфографіка: вейп" loading="lazy"><span>Вейп — не пара</span>
+          <button class="gallery-item" data-caption="Аерозоль вейпів містить нікотин і токсичні речовини (ВООЗ).">
+            <img src="img/vape.svg" alt="Інфографіка: вейп"><span>Вейп — не пара</span>
           </button>
-          <button class="gallery-item" data-full="img/pechinka.svg" data-caption="Алкоголь пов'язаний з понад 200 хворобами і 7 видами раку (ВООЗ Європа).">
-            <img src="img/pechinka.svg" alt="Інфографіка: алкоголь" loading="lazy"><span>Алкоголь</span>
+          <button class="gallery-item" data-caption="Алкоголь пов'язаний з понад 200 хворобами і 7 видами раку (ВООЗ Європа).">
+            <img src="img/pechinka.svg" alt="Інфографіка: алкоголь"><span>Алкоголь</span>
           </button>
-          <button class="gallery-item" data-full="img/serce.svg" data-caption="У 2019 році алкоголь спричинив 474 000 смертей від серцево-судинних хвороб (ВООЗ).">
-            <img src="img/serce.svg" alt="Інфографіка: серце і судини" loading="lazy"><span>Серце і судини</span>
+          <button class="gallery-item" data-caption="У 2019 році алкоголь спричинив 474 000 смертей від серцево-судинних хвороб (ВООЗ).">
+            <img src="img/serce.svg" alt="Інфографіка: серце і судини"><span>Серце і судини</span>
           </button>
-          <button class="gallery-item" data-full="img/potyag.svg" data-caption="Контактна мережа: близько 27 500 вольт. Дуга може вдарити без дотику.">
-            <img src="img/potyag.svg" alt="Інфографіка: провід над поїздом" loading="lazy"><span>Провід над поїздом</span>
+          <button class="gallery-item" data-caption="Контактна мережа: близько 27 500 вольт. Дуга може вдарити без дотику.">
+            <img src="img/potyag.svg" alt="Інфографіка: провід над поїздом"><span>Провід над поїздом</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Вікно збільшення (лайтбокс). Спочатку сховане -->
-    <div class="lightbox" role="dialog" aria-label="Збільшене зображення">
-      <button class="lb-btn lb-close" aria-label="Закрити">✕</button>
-      <button class="lb-btn lb-prev" aria-label="Попереднє">‹</button>
+    <div class="lightbox">
+      <button class="lb-btn lb-close">✕</button>
+      <button class="lb-btn lb-prev">‹</button>
       <img src="" alt="">
       <p></p>
-      <button class="lb-btn lb-next" aria-label="Наступне">›</button>
+      <button class="lb-btn lb-next">›</button>
     </div>
   </main>
 
   <footer class="footer">
     <div class="container">
-      <p>© 2026 «Обери життя» — навчальний проєкт з веб-технологій, учениця 11 класу.</p>
+      <p>2026 «Обери життя»</p>
       <p>Інформація на сайті має освітній характер. <a href="dovidka.html#dzherela">Джерела</a></p>
     </div>
   </footer>

@@ -1,26 +1,18 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <!-- Кодування, щоб українські літери показувались правильно -->
   <meta charset="UTF-8">
-  <!-- Правильний масштаб на телефонах -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Пізнавальний сайт про шкоду куріння, вейпів, алкоголю та трейнхопінгу">
   <title>Обери життя — Головна</title>
-  <!-- Шрифти Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <!-- Наш файл стилів -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- ===== ШАПКА САЙТУ ===== -->
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo">🌿 Обери <span>життя</span></a>
-      <button class="burger" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <button class="burger">☰</button>
       <nav class="nav">
         <ul>
           <li><a href="index.html" class="active">Головна</a></li>
@@ -33,7 +25,6 @@
   </header>
 
   <main>
-    <!-- ===== ГОЛОВНИЙ БАНЕР ===== -->
     <section class="hero">
       <div class="container">
         <h1>Твоє здоров'я — твій вибір</h1>
@@ -43,7 +34,6 @@
       </div>
     </section>
 
-    <!-- ===== СТАТИСТИКА (числа анімуються через JS) ===== -->
     <section class="stats">
       <div class="container reveal">
         <h2>Цифри, над якими варто замислитись</h2>
@@ -68,14 +58,13 @@
       </div>
     </section>
 
-    <!-- ===== КАРТКИ ФАКТІВ (перевертаються при кліку) ===== -->
     <section>
       <div class="container reveal">
         <h2>Чи знаєш ти, що…</h2>
         <p class="section-lead">Натисни на картку, щоб перевернути її і побачити факт.</p>
         <div class="flip-grid">
 
-          <button class="flip-card" aria-label="Факт про пасивне куріння">
+          <button class="flip-card">
             <div class="flip-inner">
               <div class="flip-front">
                 <div class="icon">🚬</div>
@@ -89,7 +78,7 @@
             </div>
           </button>
 
-          <button class="flip-card" aria-label="Факт про вейпи">
+          <button class="flip-card">
             <div class="flip-inner">
               <div class="flip-front">
                 <div class="icon">💨</div>
@@ -103,7 +92,7 @@
             </div>
           </button>
 
-          <button class="flip-card" aria-label="Факт про алкоголь і молодь">
+          <button class="flip-card">
             <div class="flip-inner">
               <div class="flip-front">
                 <div class="icon">🍺</div>
@@ -117,7 +106,7 @@
             </div>
           </button>
 
-          <button class="flip-card" aria-label="Факт про трейнхопінг">
+          <button class="flip-card">
             <div class="flip-inner">
               <div class="flip-front">
                 <div class="icon">⚡</div>
@@ -135,7 +124,6 @@
       </div>
     </section>
 
-    <!-- ===== ТЕМИ САЙТУ ===== -->
     <section class="stats">
       <div class="container reveal">
         <h2>Про що цей сайт</h2>
@@ -166,15 +154,13 @@
     </section>
   </main>
 
-  <!-- ===== ПІДВАЛ ===== -->
   <footer class="footer">
     <div class="container">
-      <p>© 2026 «Обери життя» — навчальний проєкт з веб-технологій, учениця 11 класу.</p>
+      <p>2026 «Обери життя»</p>
       <p>Інформація на сайті має освітній характер. <a href="dovidka.html#dzherela">Джерела</a></p>
     </div>
   </footer>
 
-  <!-- Підключаємо JavaScript в кінці, щоб сторінка вже була завантажена -->
   <script src="js/script.js"></script>
 </body>
 </html>
